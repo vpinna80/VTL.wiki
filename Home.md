@@ -31,4 +31,4 @@ The E&E core libraries are developed in JAVA. The goal of this tool is to help u
 
 With the VTL Engine it is possible to easily work with data stored in many different ways. The so called _environments_ provide a simple way to connect the engine with the most popular data source types (e.g. CSV files, local R data.frames, SDMX REST providers...). It is also possible to develop custom environments to connect the engine to your specific data storage.
 
-_VTL E&E is an [open source](https://osiride-public/~896sia/VTL/$%7BscmUrl%7D) project led by Bank of Italy and built with [Apache Maven](http://maven.apache.org/)._  _The project is licensed under the [European Public License 1.2.](https://osiride-public/~896sia/VTL/$%7BlicenseUrl%7D)_
+_VTL E&E is an Open Source project led by Bank of Italy and built with [Apache Maven](http://maven.apache.org/)._  _The project is licensed under the [European Public License 1.2.](https://osiride-public/~896sia/VTL/$%7BlicenseUrl%7D)_
