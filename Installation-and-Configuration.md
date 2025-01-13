@@ -1,0 +1,26 @@
+# Installation of the RVTL package
+
+Requirements:
+
+* Java >= 11
+* R >= 4.2.0
+* R packages: c('rJava', 'R6', 'RJSDMX', 'igraph', 'networkD3', 'DT', 'shiny', 'shinydashboard', 'shinyjs', 'sortable', 'jdx', 'xtable', 'dplyr')
+
+To install:
+
+Download the package from the _releases_ section of the repository and install it as a standard R package: 
+
+`install.packages("full path to package", repos = NULL, type = "source")`
+
+# Configuration
+
+## Proxy settings
+In case you are behind a proxy and you need to connect to the internet (e.g. to use the SDMX environment), you can configure your proxy settings in the *Network Settings* panel of VTL Studio.
+
+![immagine](https://github.com/user-attachments/assets/5f90bdd4-0acb-4063-9c60-62d050be249b)
+
+## Data and Metadata sources settings
+
+You can decide which type of data and metadata source to enable in the *Engine Settings* panel of VTL Studio. The characteristics of the available _Data Environments_ and _Metadata Repositories_ will be detailed later in the specific sections of this wiki.
+
+![immagine](https://github.com/user-attachments/assets/bfd8ea3e-ce39-484d-ad08-c627c5f8cb71)
