@@ -42,7 +42,7 @@ The CSV environment offers users the possibility to use, for their transformatio
 
 The CSV environment is not available by default: you have to explicitly enable it in the _Engine Settings_ panel, by moving its label from the _Available_ to the _Active_ box. 
 
-![immagine](https://github.com/user-attachments/assets/0a799f2e-0066-4b31-a695-46c54d52a19e)
+![immagine](https://github.com/user-attachments/assets/f9b0f9a2-1ff9-4b0e-822c-10da3d555382)
 
 Once enabled, the environment directory must be configured in the _Environment Properties_ box. Select the environment from the choice list and write the directory where your csv files are stored.
 
