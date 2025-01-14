@@ -159,6 +159,8 @@ The transformation could be:
 ds_r := ds_1 + ds_2;
 ```
 
+Just compile the transformation and check the output in the Dataset, Structure and Graph explorers.
+
 # The SDMX Environment
 TODO
 
