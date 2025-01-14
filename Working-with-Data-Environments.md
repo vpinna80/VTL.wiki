@@ -1,14 +1,14 @@
 Data Environments are containers of data that the VTL E&E knows how to work with. The environments that are available out-of-the-box are:
 
 * **The R Environment**
+* **The CSV Environment**
 * **The SDMX Environment**
-* **The csv Environment**
 * **The Spark Environment**
 
 Furthermore, the **In-Memory Environment** exists and it is used by the engine to keep transformation steps results.
 
 # The R Environment
-If you are working with the VTL E&E inside an R session (i.e. using the RVTL package), the engine will be able to use the data.frames that are stored in the R Global Environment by default. This environment can be used in two different ways:
+If you are working with the VTL E&E inside an R session (i.e. using the RVTL package), the engine will be able to use the data.frames that are stored in the R Global Environment **by default**. This environment can be used in two different ways:
 
 1. **Standalone:** the data.frames are seamleassly available in the transformations, provided that they contain an attribute named **identifiers** that lists the dataset identifier components and an attribute names **measures** that lists the measure components. In the standalone mode the dataframe variables (the VTL components) can be of type: **Integer**, **String**, **Numeric**, **Boolean** and **Date**. Domains (codelists) are not supported.
 2. **Metadata first:** in this case the data.frames have to listed in the metadata _JSON repository_ (see section on metadata repositories for details). There are no limitations on the data types.
@@ -37,10 +37,15 @@ ds3:=ds1+ds2;
 
 Just compile the transformation and check the output in the Dataset, Structure and Graph explorers.
 
-# The SDMX Environment
-TODO
-
 # The CSV Environment
+The CSV environment is not available by default: you have to explicitly enable it in the _Engine Settings_ panel, by moving its label from the _Available_ to the _Active_ box. (Remember to save the configuration after the changes). Furthermore, this environment only works coupled with the JSON repository.
+
+![immagine](https://github.com/user-attachments/assets/0a799f2e-0066-4b31-a695-46c54d52a19e)
+
+Once enabled, the environment must be configured in the _Environment Properties_ box. Select the environment from the choice list and write the directory where your csv files are stored.
+
+
+# The SDMX Environment
 TODO
 
 # The Spark Environment
