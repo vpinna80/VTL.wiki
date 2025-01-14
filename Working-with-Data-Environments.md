@@ -11,7 +11,7 @@ Furthermore, the **In-Memory Environment** exists and it is used by the engine t
 If you are working with the VTL E&E inside an R session (i.e. using the RVTL package), the engine will be able to use the data.frames that are stored in the R Global Environment **by default**. This environment can be used in two different ways:
 
 1. **Standalone:** the data.frames are seamleassly available in the transformations, provided that they contain an attribute named **identifiers** that lists the dataset identifier components and an attribute names **measures** that lists the measure components. In the standalone mode the dataframe variables (the VTL components) can be of type: **Integer**, **String**, **Numeric**, **Boolean** and **Date**. Domains (codelists) are not supported.
-2. **Metadata first:** in this case the data.frames have to listed in the metadata _JSON repository_ (see section on metadata repositories for details). There are no limitations on the data types.
+2. **Coupled with the JSON metadata repository:** in this case the data.frames have to listed in the metadata _JSON repository_ (see section on metadata repositories for details). There are no limitations on the data types.
 
 ### Standalone R env Example 
 
@@ -29,6 +29,85 @@ attr(ds_1, 'measures') <- c('m')
 ```
 
 Now you can launch vtlStudio and use the editor to write a transformation that uses the **ds1** dataset as input as in the following example:
+
+```
+ds_2:=ds_1;
+ds_3:=ds_1 + ds_2;
+```
+
+Just compile the transformation and check the output in the Dataset, Structure and Graph explorers.
+
+### R env with JSON metadata Example 
+In RStudio create a simple data.frame. In this case there is no need to specify the _identifiers_ and _measures_ attributes.
+
+```
+library(RVTL)
+ds_1=data.frame(Id_1=c(10L, 10L, 11L, 11L),                                     
+               Id_2 = c('A', 'B', 'A', 'B'),
+               Me_1 = c(5L, 2L, 3L, 4L),        
+               Me_2 = c(5.0, 10.5, 12.2, 20.3)) 
+```
+
+To enable the JSON repository containing all the structural information about the csv datasets, select it in the _Metadata Repository_ choice list and set the URL to the json file (note the forward slashes and the _file:///_ start). 
+
+![immagine](https://github.com/user-attachments/assets/b3cb64b4-509d-49cc-87ac-a976faf3d6e8)
+
+The information about the structure of the dataset will be retrieved from this repository. This is an example of a json file:
+
+**ex_1.json**
+```
+{
+  "datasets": [
+    {
+      "name": "ds_1",
+      "structure": "DS_1",
+      "source": "csv:ds_1.csv"
+    }
+  ],
+  "structures": [
+    {
+      "name": "DS_1",
+      "components": [
+        {
+          "name": "Id_1",
+          "role": "Identifier"
+        },
+        {
+          "name": "Id_2",
+          "role": "Identifier"
+        },
+        {
+          "name": "Me_1",
+          "role": "Measure"
+        },
+        {
+          "name": "Me_2",
+          "role": "Measure"
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "name": "Id_1",
+      "domain": "integer"
+    },
+    {
+      "name": "Id_2",
+      "domain": "string"
+    },
+    {
+      "name": "Me_1",
+      "domain": "integer"
+    },
+    {
+      "name": "Me_2",
+      "domain": "number"
+    }
+  ]
+}
+```
+In the editor write a simple transformation that uses **ds_1** as input:
 
 ```
 ds_2:=ds_1;
