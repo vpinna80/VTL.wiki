@@ -37,3 +37,11 @@ ds3:=ds1+ds2;
 
 Just compile the transformation and check the output in the Dataset, Structure and Graph explorers.
 
+# The SDMX Environment
+TODO
+
+# The CSV Environment
+TODO
+
+# The Spark Environment
+TODO
