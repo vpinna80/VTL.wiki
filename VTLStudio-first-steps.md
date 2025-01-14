@@ -7,7 +7,11 @@ and launch the shiny app:
 
 `vtlStudio()`
 
-This will open the VTLStudio app in your default browser. By default, a new session, named _test_, will be created and displayed in the _Active VTL Session_ choice list in the left. The editor is ready for your code. As an example, you can type the following transformation that only involves scalar values:
+This will open the VTLStudio app in your default browser. 
+
+### Write your first transformation
+
+By default, a new session, named _test_, will be created and displayed in the _Active VTL Session_ choice list in the left. The editor is ready for your code. As an example, you can type the following transformation that only involves scalar values:
 
 `a:=1.23;` <br>
 `b:=a*12;` <br>
@@ -17,7 +21,11 @@ This will open the VTLStudio app in your default browser. By default, a new sess
 
 ![immagine](https://github.com/user-attachments/assets/5e6fae80-7f39-4dc3-b4d1-db948c651126)
 
-To compile the code, press the **compile** button (or Ctrl+Enter). Now you can check the results in the _Dataset Explorer_ 
+To compile the code, press the **compile** button (or Ctrl+Enter). 
+
+### Check the results
+
+Now you can check the results in the _Dataset Explorer_ 
 
 ![immagine](https://github.com/user-attachments/assets/04b8f2fd-1e77-4c8c-81a6-cdf107a834ca)
 
