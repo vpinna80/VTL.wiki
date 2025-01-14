@@ -11,7 +11,7 @@ Furthermore, the **In-Memory Environment** exists and it is used by the engine t
 If you are working with the VTL E&E inside an R session (i.e. using the RVTL package), the engine will be able to use the data.frames that are stored in the R Global Environment by default. This environment can be used in two different ways:
 
 1. **Standalone:** the data.frames are seamleassly available in the transformations, provided that they contain an attribute named **identifiers** that lists the dataset identifier components and an attribute names **measures** that lists the measure components. In the standalone mode the dataframe variables (the VTL components) can be of type: **Integer**, **String**, **Numeric**, **Boolean** and **Date**. Domains (codelists) are not supported.
-2. **Metadata first:** in this case the data.frames have to listed in the metadata _JSON repository_ (see section on metadata repositories for details). In this case there are no limitations on the data types.
+2. **Metadata first:** in this case the data.frames have to listed in the metadata _JSON repository_ (see section on metadata repositories for details). There are no limitations on the data types.
 
 ### Standalone Example 
 
