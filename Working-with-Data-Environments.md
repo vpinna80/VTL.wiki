@@ -19,35 +19,143 @@ Open RStudio and load the RVTL package. The create a data.frame as in the follow
 
 ```
 library(RVTL)
-ds1=data.frame(l=letters,                                     #string component
+ds_1=data.frame(l=letters,                                     #string component
                n=as.integer(1:length(letters)),               #integercomponent
                m=rnorm(n = length(letters), mean = 0),        #numeric component
                b=rnorm(n = length(letters), mean = 0) >0,     #boolean component
                d=as.Date('2020-01-01') + 1:length(letters))   #date component
-attr(ds1, 'identifiers') <- c('l', 'n')
-attr(ds1, 'measures') <- c('m')
+attr(ds_1, 'identifiers') <- c('l', 'n')
+attr(ds_1, 'measures') <- c('m')
 ```
 
 Now you can launch vtlStudio and use the editor to write a transformation that uses the **ds1** dataset as input as in the following example:
 
 ```
-ds2:=ds1;
-ds3:=ds1+ds2;
+ds_2:=ds_1;
+ds_3:=ds_1 + ds_2;
 ```
 
 Just compile the transformation and check the output in the Dataset, Structure and Graph explorers.
 
 # The CSV Environment
-The CSV environment offers users the possibility to use, for their transformations, very simple csv files that are stored in a local directory. This environment works tightly coupled to the _JSON repository_ (see the wiki section dedicated to metadata repositories for details).
+The CSV environment offers users the possibility to deal, for their transformations, eith very simple csv files that are stored in a local directory. This environment works tightly coupled to the _JSON repository_ (see the wiki section dedicated to metadata repositories for details).
 
 The CSV environment is not available by default: you have to explicitly enable it in the _Engine Settings_ panel, by moving its label from the _Available_ to the _Active_ box. 
 
 ![immagine](https://github.com/user-attachments/assets/f9b0f9a2-1ff9-4b0e-822c-10da3d555382)
 
-Once enabled, the environment directory must be configured in the _Environment Properties_ box. Select the environment from the choice list and write the directory where your csv files are stored.
+Once enabled, the environment directory must be configured in the _Environment Properties_ box. Select the environment from the choice list and write the directory where your csv files are stored (note the back slashes).
 
-To enable the JSON repository containing all the structural information about the csv datasets, select it in the _Metadata Repository_ choice list and set the URL to the json file.
+![immagine](https://github.com/user-attachments/assets/4029e583-980a-431a-a235-431adb317286)
 
+To enable the JSON repository containing all the structural information about the csv datasets, select it in the _Metadata Repository_ choice list and set the URL to the json file (note the forward slashes and the _file:///_ start).
+
+![immagine](https://github.com/user-attachments/assets/b3cb64b4-509d-49cc-87ac-a976faf3d6e8)
+
+Now you can write a transformation that uses the names of the csv files as datasets. As an example, you can use the following csvs and json file:
+
+**ds_1.csv**
+```
+Id_1,Id_2,Me_1,Me_2
+10,A,5,5.0
+10,B,2,10.5
+11,A,3,12.2
+11,B,4,20.3
+```
+
+**ds_2.csv**
+```
+Id_1,Id_2,Me_1,Me_2
+10,A,10,3.0
+10,C,11,6.2
+11,B,6,7.0
+```
+
+**ex_1.json**
+```
+{
+  "datasets": [
+    {
+      "name": "ds_1",
+      "structure": "DS_1",
+      "source": "csv:ds_1.csv"
+    },
+    {
+      "name": "ds_2",
+      "structure": "DS_2",
+      "source": "csv:ds_2.csv"
+    }
+  ],
+  "structures": [
+    {
+      "name": "DS_1",
+      "components": [
+        {
+          "name": "Id_1",
+          "role": "Identifier"
+        },
+        {
+          "name": "Id_2",
+          "role": "Identifier"
+        },
+        {
+          "name": "Me_1",
+          "role": "Measure"
+        },
+        {
+          "name": "Me_2",
+          "role": "Measure"
+        }
+      ]
+    },
+    {
+      "name": "DS_2",
+      "components": [
+        {
+          "name": "Id_1",
+          "role": "Identifier"
+        },
+        {
+          "name": "Id_2",
+          "role": "Identifier"
+        },
+        {
+          "name": "Me_1",
+          "role": "Measure"
+        },
+        {
+          "name": "Me_2",
+          "role": "Measure"
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "name": "Id_1",
+      "domain": "integer"
+    },
+    {
+      "name": "Id_2",
+      "domain": "string"
+    },
+    {
+      "name": "Me_1",
+      "domain": "integer"
+    },
+    {
+      "name": "Me_2",
+      "domain": "number"
+    }
+  ]
+}
+```
+
+The transformation could be:
+
+```
+ds_r := ds_1 + ds_2;
+```
 
 # The SDMX Environment
 TODO
