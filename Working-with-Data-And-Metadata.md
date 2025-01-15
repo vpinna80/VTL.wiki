@@ -273,6 +273,3 @@ A simple example transformation using the italian effective exchange rates from 
 ds:='BIS:WS_EER/D.N.B.IT';
 ```
 Just compile the transformation and check the output in the Dataset, Structure and Graph explorers. 
-
-# The Spark Environment
-TODO
