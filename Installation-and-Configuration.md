@@ -3,7 +3,7 @@
 Requirements:
 
 * Java >= 11
-* R >= 4.2.0
+* R >= 4.3.2
 * R packages: c('rJava', 'R6', 'RJSDMX', 'igraph', 'networkD3', 'DT', 'shiny', 'shinydashboard', 'shinyjs', 'sortable', 'xtable', 'dplyr')
 
 To install:
