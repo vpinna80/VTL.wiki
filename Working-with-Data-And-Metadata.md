@@ -27,13 +27,13 @@ Open RStudio and load the RVTL package. The create a data.frame as in the follow
 
 ```
 library(RVTL)
-ds_1=data.frame(l=letters,                                     #string component
+ds_1=data.frame(l=letters,                                    #string component
                n=as.integer(1:length(letters)),               #integercomponent
                m=rnorm(n = length(letters), mean = 0),        #numeric component
                b=rnorm(n = length(letters), mean = 0) >0,     #boolean component
                d=as.Date('2020-01-01') + 1:length(letters))   #date component
-attr(ds_1, 'identifiers') <- c('l', 'n')
-attr(ds_1, 'measures') <- c('m')
+attr(ds_1, 'identifiers') <- c('l', 'n')                      #this attribute tells the VTL engine what components have to be considered identifiers
+attr(ds_1, 'measures') <- c('m')                              #this attribute tells the VTL engine what components have to be considered measures
 ```
 
 Now you can launch vtlStudio and use the editor to write a transformation that uses the **ds1** dataset as input as in the following example:
