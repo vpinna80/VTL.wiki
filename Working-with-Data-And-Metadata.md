@@ -1,11 +1,19 @@
-Data Environments are containers of data that the VTL E&E knows how to work with. The environments that are available out-of-the-box are:
+Data Environments and Metadata Repositories are containers of data and metadata that the VTL E&E knows how to work with. Data environments often need to be coupled to a metadata repository to work (VTL is a metadata drive language), but in some cases they can work in a standalone way.
 
-* **The R Environment**
-* **The CSV Environment**
-* **The SDMX Environment**
-* **The Spark Environment**
+The data environments that are available out-of-the-box are:
 
-Furthermore, the **In-Memory Environment** exists and it is used by the engine to keep transformation steps results.
+* **The R Environment:** it manages data.frames contained in the R Global Environment (available only if the engine is launched from R). This environment can work in a standalone way or paired to a JSON metadata repository.
+* **The CSV Environment:** it manages csv files contained in a specific directory. It must be paired to a JSON metadata repository.
+* **The SDMX Environment:** it is a URL pointing to an SDMX REST web service. It must be paired to an SDMX metadata repository.
+* **The Spark Environment:** it manages datasets contained in a spark installation. It must be paired to a JSON metadata repository.
+
+The metadadata repositories that are available out-of-the-box are:
+
+* **The JSON Repository:** it's a json file that contains all structural information about datasets. It must be compiled according to the [guidelines](https://github.com/sdmx-twg/vtl/blob/master/Guidelines.md) that have been agreed by the VTL community
+* **The SDMX Repository:** it is a URL pointing to an SDMX REST web service.
+* **The SDMX & JSON combined Repository:** its a combination of the two repository types, useful to exploit the rich metadata contained in an SDMX provider plus the flexibility of the json repo.
+
+Furthermore, the **In-Memory Environment** and **In-Memory Repository** exist and they are used by the engine to store the transformation steps results (final and intermediate).
 
 # The R Environment
 If you are working with the VTL E&E inside an R session (i.e. using the RVTL package), the engine will be able to use the data.frames that are stored in the R Global Environment **by default**. This environment can be used in two different ways:
