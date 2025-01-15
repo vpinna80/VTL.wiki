@@ -5,7 +5,7 @@ The data environments that are available out-of-the-box are:
 * **The R Environment:** it manages data.frames contained in the R Global Environment (available only if the engine is launched from R). This environment can work in a standalone way or paired to a JSON metadata repository.
 * **The CSV Environment:** it manages csv files contained in a specific directory. It must be paired to a JSON metadata repository.
 * **The SDMX Environment:** it is a URL pointing to an SDMX REST web service. It must be paired to an SDMX metadata repository.
-* **The Spark Environment:** it manages datasets contained in a spark installation. It must be paired to a JSON metadata repository.
+* **The Spark Environment:** it manages datasets contained in a spark local or remote installation. Refer to the Spark section of this wiki for details.
 
 The metadadata repositories that are available out-of-the-box are:
 
