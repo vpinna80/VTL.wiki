@@ -4,8 +4,7 @@ Requirements:
 
 * Java >= 11
 * R >= 4.3.2
-* R packages: 
-  `install.packages(c('rJava', 'R6', 'shiny', 'igraph', 'networkD3', 'shinydashboard', 'shinyjs', 'sortable', 'DT', 'data.table'))`
+* R packages: <br>`install.packages(c('rJava', 'R6', 'shiny', 'igraph', 'networkD3', 'shinydashboard', 'shinyjs', 'sortable', 'DT', 'data.table'))`
 
 To install:
 
