@@ -19,6 +19,7 @@ Furthermore, the **In-Memory Environment** and **In-Memory Repository** exist an
 If you are working with the VTL E&E inside an R session (i.e. using the RVTL package), the engine will be able to use the data.frames that are stored in the R Global Environment **by default**. This environment can be used in two different ways:
 
 1. **Standalone:** the data.frames are seamleassly available in the transformations, provided that they contain an attribute named **identifiers** that lists the dataset identifier components and an attribute names **measures** that lists the measure components. In the standalone mode the dataframe variables (the VTL components) can be of type: **Integer**, **String**, **Numeric**, **Boolean** and **Date**. Domains (codelists) are not supported.
+
 2. **Coupled with the JSON metadata repository:** in this case the data.frames have to listed in the metadata _JSON repository_ (see section on metadata repositories for details). There are no limitations on the data types.
 
 ### Standalone R env Example 
@@ -249,7 +250,29 @@ ds_r := ds_1 + ds_2;
 Just compile the transformation and check the output in the Dataset, Structure and Graph explorers.
 
 # The SDMX Environment
-TODO
+The SDMX Environment and Repository make it possible to use data and metadata coming from an SDMX REST provider. Data and metadata can be configured to use different providers.
+
+### SDMX Env configuration
+The SDMX environment is not available by default: you have to explicitly enable it in the Engine Settings panel, by moving its label from the Available to the Active box.
+
+![immagine](https://github.com/user-attachments/assets/04f1f119-ecff-45e5-82b8-8c076c273507)
+
+Once enabled, the SDMX **data** provider URL must be configured in the Environment Properties box. Select the environment from the choice list and write the URL
+
+![immagine](https://github.com/user-attachments/assets/805dedb9-e8b1-45dc-91c6-27d05905314e)
+
+To enable the SDMX repository containing all the structural information, select it in the Metadata Repository choice list and set the URL to SDMX **metadata** provider. 
+
+![immagine](https://github.com/user-attachments/assets/13e350c0-dea9-4c5e-9446-d85611839d52)
+
+> In this example we use the BIS SDMX provider. Always remember to configure the proxy in the _Network Settings_ panel, if needed.
+
+A simple example transformation using the italian effective exchange rates from the BIS could be:
+
+```
+ds:='BIS:WS_EER/D.N.B.IT';
+```
+Just compile the transformation and check the output in the Dataset, Structure and Graph explorers. 
 
 # The Spark Environment
 TODO
