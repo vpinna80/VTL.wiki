@@ -12,6 +12,8 @@ Download the package from the _releases_ section of the repository and install i
 
 `install.packages("full path to package", repos = NULL, type = "source")`
 
+> Unfortunately, due to the size of the libraries and the CRAN limitations to this regards, it was not possible to store the package in CRAN.
+
 # Configuration
 
 ## Proxy settings
