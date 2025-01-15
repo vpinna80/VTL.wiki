@@ -69,8 +69,7 @@ The information about the structure of the dataset will be retrieved from this r
   "datasets": [
     {
       "name": "ds_1",
-      "structure": "DS_1",
-      "source": "csv:ds_1.csv"
+      "structure": "DS_1"
     }
   ],
   "structures": [
