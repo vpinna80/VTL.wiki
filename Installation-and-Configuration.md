@@ -16,6 +16,15 @@ Download the package from the _releases_ section of the repository and install i
 
 > Note that rJava has to be linked to the local Java (>= 11) installation. If your default java version does not comply, you can force the link using the JAVA_HOME env variable. E.g. in R: **Sys.setenv(JAVA_HOME="C:\\path\\to\\JAVA\\jdk-11.x.x.x")**
 
+Once installed, you can load the package as usual in R:
+
+`library(RVTL)`
+
+and then you can launch **vtlStudio**
+
+`vtlStudio()`
+
+
 # Configuration
 
 ## Proxy settings
