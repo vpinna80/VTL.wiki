@@ -37,7 +37,7 @@ Finally, you can view the DAG of this transformation in the _Graph Explorer_
 
 ![immagine](https://github.com/user-attachments/assets/741d2ce7-4dde-424a-86e5-848d464759b6)
 
-Now you can try to write you own scalar transformation. Please remember that, to have the VTL engine process you code, you always have to **compile** it. 
+Now you can try to write you own scalar transformation. Please remember that, to have the VTL engine process your code, you always have to **compile** it. 
 
 
 ***
