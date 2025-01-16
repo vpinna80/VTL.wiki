@@ -14,6 +14,8 @@ Download the package from the _releases_ section of the repository and install i
 
 > Unfortunately, due to the size of the libraries and the CRAN limitations to this regards, it was not possible to store the package in CRAN.
 
+> Note that rJava has to be linked to the local Java (>= 11) installation. If your default java version does not comply, you can force the link using the JAVA_HOME env variable. E.g. in R: **Sys.setenv(JAVA_HOME="C:\\path\\to\\JAVA\\jdk-11.x.x.x")**
+
 # Configuration
 
 ## Proxy settings
