@@ -24,6 +24,7 @@ and then you can launch **vtlStudio**
 
 `vtlStudio()`
 
+![immagine](https://github.com/user-attachments/assets/415e25f8-f3fd-4eb6-bd5a-47cc0b6792a1)
 
 # Configuration
 
