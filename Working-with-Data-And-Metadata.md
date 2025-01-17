@@ -15,6 +15,8 @@ The metadadata repositories that are available out-of-the-box are:
 
 Furthermore, the **In-Memory Environment** and **In-Memory Repository** exist and they are used by the engine to store the transformation steps results (final and intermediate).
 
+***
+
 # The R Environment
 If you are working with the VTL E&E inside an R session (i.e. using the RVTL package), the engine will be able to use the data.frames that are stored in the R Global Environment **by default**. This environment can be used in two different ways:
 
