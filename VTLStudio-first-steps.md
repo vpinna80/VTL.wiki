@@ -37,10 +37,10 @@ Finally, you can view the DAG of this transformation in the _Graph Explorer_
 
 ![immagine](https://github.com/user-attachments/assets/741d2ce7-4dde-424a-86e5-848d464759b6)
 
-Now you can try to write you own scalar transformation. Please remember that, to have the VTL engine process your code, you always have to **compile** it. 
+Now you can try to write your own scalar transformation. Please remember that, to have the VTL engine process your code, you always have to **compile** it. 
 
 
 ***
 
 
-> Working with scalars is quick and easy, but not very useful. Real world data comes in the form of datasets: if you want ot learn how to load your data into the engine and work with it you can check the _Data Environments_ and _Metadata Repositories_ sections of this wiki.
+> Working with scalars is quick and easy, but not very useful. Real world data comes in the form of datasets: if you want to learn how to load your data into the engine and to work with it, you can check the _Data Environments_ and _Metadata Repositories_ sections of this wiki.
