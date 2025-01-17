@@ -127,7 +127,7 @@ Just compile the transformation and check the output in the Dataset, Structure a
 # The CSV Environment
 The CSV environment offers users the possibility to deal, for their transformations, eith very simple csv files that are stored in a local directory. This environment works tightly coupled to the _JSON repository_ (see the wiki section dedicated to metadata repositories for details).
 
-### CSV env Configuration
+### CSV Env Example
 The CSV environment is not available by default: you have to explicitly enable it in the _Engine Settings_ panel, by moving its label from the _Available_ to the _Active_ box. 
 
 ![immagine](https://github.com/user-attachments/assets/f9b0f9a2-1ff9-4b0e-822c-10da3d555382)
@@ -140,7 +140,6 @@ To enable the JSON repository containing all the structural information about th
 
 ![immagine](https://github.com/user-attachments/assets/b3cb64b4-509d-49cc-87ac-a976faf3d6e8)
 
-### CSV env Example
 Now you can write a transformation that uses the names of the csv files as datasets. As an example, you can use the following csvs and json file (just copy them into the direcories you configure in your engine):
 
 **ds_1.csv**
