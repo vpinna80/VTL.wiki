@@ -127,7 +127,7 @@ ds_3:=ds_1 + ds_2;
 Just compile the transformation and check the output in the Dataset, Structure and Graph explorers.
 
 # The CSV Environment
-The CSV environment offers users the possibility to deal, for their transformations, eith very simple csv files that are stored in a local directory. This environment works tightly coupled to the _JSON repository_ (see the wiki section dedicated to metadata repositories for details).
+The CSV environment offers users the possibility to deal, for their transformations, with very simple csv files that are stored in a local directory. This environment works tightly coupled to the _JSON repository_ (see the wiki section dedicated to metadata repositories for details).
 
 ### CSV Env Example
 The CSV environment is not available by default: you have to explicitly enable it in the _Engine Settings_ panel, by moving its label from the _Available_ to the _Active_ box. 
