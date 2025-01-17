@@ -218,7 +218,7 @@ Just compile the transformation and check the output in the Dataset, Structure a
 # The SDMX Environment
 The SDMX Environment and Repository make it possible to use data and metadata coming from an SDMX REST provider. Data and metadata can be configured to use different providers.
 
-### SDMX Env configuration
+### SDMX Env example
 The SDMX environment is not available by default: you have to explicitly enable it in the Engine Settings panel, by moving its label from the Available to the Active box.
 
 ![immagine](https://github.com/user-attachments/assets/04f1f119-ecff-45e5-82b8-8c076c273507)
@@ -239,3 +239,7 @@ A simple example transformation using the italian effective exchange rates from 
 ds:='BIS:WS_EER(1.0)/D.N.B.IT';
 ```
 Just compile the transformation and check the output in the Dataset, Structure and Graph explorers. 
+
+### SDMX Env with JSON metadata Example 
+
+TODO
