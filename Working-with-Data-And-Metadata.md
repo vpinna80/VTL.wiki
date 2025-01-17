@@ -141,7 +141,7 @@ To enable the JSON repository containing all the structural information about th
 ![immagine](https://github.com/user-attachments/assets/b3cb64b4-509d-49cc-87ac-a976faf3d6e8)
 
 ### CSV env Example
-Now you can write a transformation that uses the names of the csv files as datasets. As an example, you can use the following csvs and json file:
+Now you can write a transformation that uses the names of the csv files as datasets. As an example, you can use the following csvs and json file (just copy them into the direcories you configure in your engine):
 
 **ds_1.csv**
 ```
