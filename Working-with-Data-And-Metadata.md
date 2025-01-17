@@ -152,14 +152,6 @@ Id_1,Id_2,Me_1,Me_2
 11,B,4,20.3
 ```
 
-**ds_2.csv**
-```
-Id_1,Id_2,Me_1,Me_2
-10,A,10,3.0
-10,C,11,6.2
-11,B,6,7.0
-```
-
 **ex_1.json**
 ```
 {
@@ -168,37 +160,11 @@ Id_1,Id_2,Me_1,Me_2
       "name": "ds_1",
       "structure": "DS_1",
       "source": "csv:ds_1.csv"
-    },
-    {
-      "name": "ds_2",
-      "structure": "DS_2",
-      "source": "csv:ds_2.csv"
     }
   ],
   "structures": [
     {
       "name": "DS_1",
-      "components": [
-        {
-          "name": "Id_1",
-          "role": "Identifier"
-        },
-        {
-          "name": "Id_2",
-          "role": "Identifier"
-        },
-        {
-          "name": "Me_1",
-          "role": "Measure"
-        },
-        {
-          "name": "Me_2",
-          "role": "Measure"
-        }
-      ]
-    },
-    {
-      "name": "DS_2",
       "components": [
         {
           "name": "Id_1",
@@ -243,7 +209,8 @@ Id_1,Id_2,Me_1,Me_2
 The transformation could be:
 
 ```
-ds_r := ds_1 + ds_2;
+ds_2 := ds_1;
+ds_3 := ds_1 + ds_2;
 ```
 
 Just compile the transformation and check the output in the Dataset, Structure and Graph explorers.
