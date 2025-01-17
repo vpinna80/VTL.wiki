@@ -231,11 +231,11 @@ To enable the SDMX repository containing all the structural information, select 
 
 ![immagine](https://github.com/user-attachments/assets/13e350c0-dea9-4c5e-9446-d85611839d52)
 
-> In this example we use the BIS SDMX provider. Always remember to configure the proxy in the _Network Settings_ panel, if needed.
+> In this example we use the BIS public SDMX provider (https://stats.bis.org/api/v1). Always remember to **configure the proxy** in the _Network Settings_ panel, if needed.
 
 A simple example transformation using the italian effective exchange rates from the BIS could be:
 
 ```
-ds:='BIS:WS_EER/D.N.B.IT';
+ds:='BIS:WS_EER(1.0)/D.N.B.IT';
 ```
 Just compile the transformation and check the output in the Dataset, Structure and Graph explorers. 
