@@ -3,15 +3,15 @@ Data Environments and Metadata Repositories are containers of data and metadata 
 The data environments that are available out-of-the-box are:
 
 * **The R Environment:** it manages data.frames contained in the R Global Environment (available only if the engine is launched from R). This environment can work in a standalone way or paired to a JSON metadata repository.
-* **The CSV Environment:** it manages csv files contained in a specific directory. It must be paired to a JSON metadata repository.
+* **The CSV Environment:** it manages CSV files contained in a specific directory. It must be paired to a JSON metadata repository.
 * **The SDMX Environment:** it is a URL pointing to an SDMX REST web service. It must be paired to an SDMX metadata repository.
 * **The Spark Environment:** it manages datasets contained in a spark local or remote installation. Refer to the Spark section of this wiki for details.
 
-The metadadata repositories that are available out-of-the-box are:
+The metadata repositories that are available out-of-the-box are:
 
 * **The JSON Repository:** it's a json file that contains all structural information about datasets. It must be compiled according to the [guidelines](https://github.com/sdmx-twg/vtl/blob/master/Guidelines.md) that have been agreed by the VTL community
 * **The SDMX Repository:** it is a URL pointing to an SDMX REST web service.
-* **The SDMX & JSON combined Repository:** its a combination of the two repository types, useful to exploit the rich metadata contained in an SDMX provider plus the flexibility of the json repo.
+* **The SDMX & JSON combined Repository:** it's a combination of the two repository types, useful to exploit the rich metadata contained in an SDMX provider plus the flexibility of the json repo.
 
 Furthermore, the **In-Memory Environment** and **In-Memory Repository** exist and they are used by the engine to store the transformation steps results (final and intermediate).
 
@@ -59,7 +59,7 @@ ds_1=data.frame(Id_1=c(10L, 10L, 11L, 11L),
                Me_2 = c(5.0, 10.5, 12.2, 20.3)) 
 ```
 
-To enable the JSON repository containing all the structural information about the csv datasets, select it in the _Metadata Repository_ choice list and set the URL to the json file (note the forward slashes and the _file:///_ start). 
+To enable the JSON repository containing all the structural information about the CSV datasets, select it in the _Metadata Repository_ choice list and set the URL to the json file (note the forward slashes and the _file:///_ start). 
 
 ![immagine](https://github.com/user-attachments/assets/b3cb64b4-509d-49cc-87ac-a976faf3d6e8)
 
@@ -127,22 +127,22 @@ ds_3:=ds_1 + ds_2;
 Just compile the transformation and check the output in the Dataset, Structure and Graph explorers.
 
 # The CSV Environment
-The CSV environment offers users the possibility to deal, for their transformations, with very simple csv files that are stored in a local directory. This environment works tightly coupled to the _JSON repository_ (see the wiki section dedicated to metadata repositories for details).
+The CSV environment offers users the possibility to deal, for their transformations, with very simple CSV files that are stored in a local directory. This environment works tightly coupled to the _JSON repository_ (see the wiki section dedicated to metadata repositories for details).
 
 ### CSV Env Example
 The CSV environment is not available by default: you have to explicitly enable it in the _Engine Settings_ panel, by moving its label from the _Available_ to the _Active_ box. 
 
 ![immagine](https://github.com/user-attachments/assets/f9b0f9a2-1ff9-4b0e-822c-10da3d555382)
 
-Once enabled, the environment directory must be configured in the _Environment Properties_ box. Select the environment from the choice list and write the directory where your csv files are stored (note the back slashes).
+Once enabled, the environment directory must be configured in the _Environment Properties_ box. Select the environment from the choice list and write the directory where your CSV files are stored (note the back slashes).
 
 ![immagine](https://github.com/user-attachments/assets/4029e583-980a-431a-a235-431adb317286)
 
-To enable the JSON repository containing all the structural information about the csv datasets, select it in the _Metadata Repository_ choice list and set the URL to the json file (note the forward slashes and the _file:///_ start).
+To enable the JSON repository containing all the structural information about the CSV datasets, select it in the _Metadata Repository_ choice list and set the URL to the json file (note the forward slashes and the _file:///_ start).
 
 ![immagine](https://github.com/user-attachments/assets/b3cb64b4-509d-49cc-87ac-a976faf3d6e8)
 
-Now you can write a transformation that uses the names of the csv files as datasets. As an example, you can use the following csvs and json file (just copy them into the direcories you configure in your engine):
+Now you can write a transformation that uses the names of the CSV files as datasets. As an example, you can use the following CSVs and json file (just copy them into the direcories you configure in your engine):
 
 **ds_1.csv**
 ```
