@@ -252,7 +252,7 @@ In R, create a data.frame as in the following snippet
 ```
 library(RVTL)
 ds_1=data.frame(Id_1=c(10L, 10L, 11L, 11L),                                     
-               Id_2 = c('A', 'B', 'A', 'B'),
+               Id_2 = c('A', 'M', 'A', 'M'),
                Me_1 = c(5L, 2L, 3L, 4L),        
                Me_2 = c(5.0, 10.5, 12.2, 20.3)) 
 ```
