@@ -245,7 +245,89 @@ Just compile the transformation and check the output in the Dataset, Structure a
 The JSON and SDMX repositories can be used together to leverage the power of SDMX metadata associating it with local data. In the following examples we'll show hot to configure the engine to work CSV and R data. 
 
 ### R data with SDMX codelists
-TODO
+In this example we will use the **CL_FREQ** codelist that is available in the **BIS public SDMX web service** (https://stats.bis.org/api/v1) as a domain for one of the variables of a data.frame that resides in the **R Global Environment**.
+
+In R, create a data.frame as in the following snippet
+
+```
+library(RVTL)
+ds_1=data.frame(Id_1=c(10L, 10L, 11L, 11L),                                     
+               Id_2 = c('A', 'B', 'A', 'B'),
+               Me_1 = c(5L, 2L, 3L, 4L),        
+               Me_2 = c(5.0, 10.5, 12.2, 20.3)) 
+```
+
+The R environment must be enabled
+
+![immagine](https://github.com/user-attachments/assets/07216f66-d983-4dec-8583-7d7f8721bc50)
+
+The combined SDMX and JSON repositories must be configured
+
+![immagine](https://github.com/user-attachments/assets/f749aa9e-fe60-4c3e-8cb7-6d788f137895)
+
+This is the content of the metadata json file (note the **CL_FREQ** type for **id_2** identifier)
+
+```
+{
+  "datasets": [
+    {
+      "name": "ds_1",
+      "structure": "DS_1"
+    }
+  ],
+  "structures": [
+    {
+      "name": "DS_1",
+      "components": [
+        {
+          "name": "Id_1",
+          "role": "Identifier"
+        },
+        {
+          "name": "Id_2",
+          "role": "Identifier"
+        },
+        {
+          "name": "Me_1",
+          "role": "Measure"
+        },
+        {
+          "name": "Me_2",
+          "role": "Measure"
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "name": "Id_1",
+      "domain": "integer"
+    },
+    {
+      "name": "Id_2",
+      "domain": "BIS:CL_FREQ(1.0)"
+    },
+    {
+      "name": "Me_1",
+      "domain": "integer"
+    },
+    {
+      "name": "Me_2",
+      "domain": "number"
+    }
+  ]
+}
+```
+
+In the VTL Studio Editor, you can type this simple transformation
+
+`ds := ds_1`
+
+and check the results. You will notice that in the structure explorer, the **id_2** column is correctly defined as an identifier and its domain is **BIS:CL_FREQ(1.0):string**
+
+![immagine](https://github.com/user-attachments/assets/6e853a52-0636-49c3-9f05-8729c5386dc1)
+
+> A similar test can be done using data from the CSV environment
 
 ### CSV data with SDMX DSD
 TODO
