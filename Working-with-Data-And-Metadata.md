@@ -321,7 +321,7 @@ This is the content of the metadata json file (note the **CL_FREQ** type for **i
 
 In the VTL Studio Editor, you can type this simple transformation
 
-`ds := ds_1`
+`ds := ds_1;`
 
 and check the results. You will notice that in the structure explorer, the **id_2** column is correctly defined as an identifier and its domain is **BIS:CL_FREQ(1.0):string**
 
@@ -330,4 +330,46 @@ and check the results. You will notice that in the structure explorer, the **id_
 > A similar test can be done using data from the CSV environment
 
 ### CSV data with SDMX DSD
-TODO
+In this example we will use the **BIS_EER** data structure definition (DSD) that is available in the **BIS public SDMX web service** (https://stats.bis.org/api/v1) as a structure for data defined in the CSV environment.
+
+The CSV environment must be enabled
+
+![immagine](https://github.com/user-attachments/assets/b72b826c-9f1b-4496-9ecf-8b47e718d8b5)
+
+The combined SDMX and JSON repositories must be configured
+
+![immagine](https://github.com/user-attachments/assets/33973942-4e05-49f9-9a0e-1f0a7f346c3f)
+
+This time the JSON metadata contents are quite simple
+
+```
+{
+  "datasets": [
+    {
+      "name": "ds_2",
+      "structure": "BIS:BIS_EER(1.0)"
+    }
+  ]
+}
+```
+
+This is the CSV that can be made available in the environment
+
+```
+TIME_PERIOD,OBS_VALUE,FREQ,EER_TYPE,EER_BASKET,REF_AREA
+1996-04-11,82.62,D,N,B,IT
+1996-04-12,82.63,D,N,B,IT
+1996-04-13,NA,D,N,B,IT
+1996-04-14,NA,D,N,B,IT
+1996-04-15,82.76,D,N,B,IT
+1996-04-16,82.54,D,N,B,IT
+```
+
+In the VTL Studio Editor, you can type this simple transformation
+
+`ds := ds_2;`
+
+and check the results. You will notice that in the structure explorer, all components are correctly associated to roles and domains from the DSD
+
+![immagine](https://github.com/user-attachments/assets/361afd3c-5b42-473a-8342-7242f6f47c48)
+
