@@ -241,6 +241,12 @@ ds:='BIS:WS_EER(1.0)/D.N.B.IT';
 ```
 Just compile the transformation and check the output in the Dataset, Structure and Graph explorers. 
 
-### SDMX Env with JSON metadata Example 
+# Mixing up things: the JSON repository as an aggregator of metadata
 
+The JSON and SDMX repositories can be used together to leverage the power of SDMX metadata associating it with local data. In the following examples we'll show hot to configure the engine to work CSV and R data. 
+
+### R data with SDMX codelists
+TODO
+
+### CSV data with SDMX DSD
 TODO
