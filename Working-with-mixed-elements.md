@@ -25,6 +25,7 @@ The combined SDMX and JSON repositories must be configured
 
 This is the content of the metadata json file (note the **CL_FREQ** type for **id_2** identifier)
 
+**ex_sdmx_cl.json**
 ```
 {
   "datasets": [
@@ -100,6 +101,8 @@ The combined SDMX and JSON repositories must be configured
 
 This time the JSON metadata contents are quite simple
 
+**ex_sdmx_dsd.json**
+
 ```
 {
   "datasets": [
@@ -112,6 +115,8 @@ This time the JSON metadata contents are quite simple
 ```
 
 This is the CSV that can be made available in the environment
+
+**ds_2**
 
 ```
 TIME_PERIOD,OBS_VALUE,OBS_STATUS,OBS_CONF,FREQ,EER_TYPE,EER_BASKET,REF_AREA,COLLECTION,TITLE_TS,OBS_PRE_BREAK,TIME_FORMAT,UNIT_MEASURE
