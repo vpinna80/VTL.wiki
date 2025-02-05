@@ -116,7 +116,7 @@ This time the JSON metadata contents are quite simple
 
 This is the CSV that can be made available in the environment
 
-**ds_2**
+**ds_2.csv**
 
 ```
 TIME_PERIOD,OBS_VALUE,OBS_STATUS,OBS_CONF,FREQ,EER_TYPE,EER_BASKET,REF_AREA,COLLECTION,TITLE_TS,OBS_PRE_BREAK,TIME_FORMAT,UNIT_MEASURE
