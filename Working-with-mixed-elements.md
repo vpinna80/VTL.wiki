@@ -114,13 +114,13 @@ This time the JSON metadata contents are quite simple
 This is the CSV that can be made available in the environment
 
 ```
-TIME_PERIOD,OBS_VALUE,FREQ,EER_TYPE,EER_BASKET,REF_AREA
-1996-04-11,82.62,D,N,B,IT
-1996-04-12,82.63,D,N,B,IT
-1996-04-13,NA,D,N,B,IT
-1996-04-14,NA,D,N,B,IT
-1996-04-15,82.76,D,N,B,IT
-1996-04-16,82.54,D,N,B,IT
+TIME_PERIOD,OBS_VALUE,OBS_STATUS,OBS_CONF,FREQ,EER_TYPE,EER_BASKET,REF_AREA,COLLECTION,TITLE_TS,OBS_PRE_BREAK,TIME_FORMAT,UNIT_MEASURE
+1996-04-11,82.62,A,F,D,N,B,IT,A,Italy - Nominal - Broad (64 economies),_N,,000
+1996-04-12,82.63,A,F,D,N,B,IT,A,Italy - Nominal - Broad (64 economies),_N,,000
+1996-04-13,1.0,H,F,D,N,B,IT,A,Italy - Nominal - Broad (64 economies),_N,,000
+1996-04-14,1.0,H,F,D,N,B,IT,A,Italy - Nominal - Broad (64 economies),_N,,000
+1996-04-15,82.76,A,F,D,N,B,IT,A,Italy - Nominal - Broad (64 economies),_N,,000
+
 ```
 
 In the VTL Studio Editor, you can type this simple transformation
