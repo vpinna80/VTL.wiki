@@ -25,7 +25,7 @@ The combined SDMX and JSON repositories must be configured
 
 This is the content of the metadata json file (note the **CL_FREQ** type for the **Id_2** identifier)
 
-**ex_sdmx_cl.json**
+**ex_1.json**
 ```
 {
   "datasets": [
@@ -101,7 +101,7 @@ The combined SDMX and JSON repositories must be configured
 
 This time the JSON metadata contents are quite simple
 
-**ex_sdmx_dsd.json**
+**ex_1.json**
 
 ```
 {
