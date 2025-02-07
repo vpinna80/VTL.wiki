@@ -1,4 +1,4 @@
-In VTL Studio you have many controls that will ease working with VTL code. Some of them are described in the follwing sections.
+In VTL Studio you have many controls that will ease working with VTL code. Some of them are described in the following sections.
 
 ### Load VTL Code into a new session
 TODO
