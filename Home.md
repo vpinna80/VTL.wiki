@@ -4,7 +4,7 @@
 
 # Minimalistic and opinionated design
 
-The E&E core libraries are developed in JAVA. The goal of this tool is to help users learn VTL and work with it in the most comfortable and usual way. For this reason, the preferred engine front-end is the RVTL R package (though the java engine can be used independently from R as well). The R package contains R functions to seamlessly communicate with the VTL engine and a _Shiny_ app called **VTLStudio** which offers a full Integrated Development Environment.
+The E&E core libraries are developed in Java. The goal of this tool is to help users learn VTL and work with it in the most comfortable and usual way. For this reason, the preferred engine front-end is the RVTL R package (though the java engine can be used independently from R as well). The R package contains R functions to seamlessly communicate with the VTL engine and a _Shiny_ app called **VTLStudio** which offers a full Integrated Development Environment.
 
 **Users can develop VTL code in the VTL Studio editor (with syntax highlighting and code suggestions):**
 
@@ -29,6 +29,6 @@ The E&E core libraries are developed in JAVA. The goal of this tool is to help u
 
 # Data and Metadata
 
-With the VTL Engine it is possible to easily work with data stored in many different ways. The so called _environments_ provide a simple way to connect the engine with the most popular data source types (e.g. CSV files, local R data.frames, SDMX REST providers...). It is also possible to develop custom environments to connect the engine to your specific data storage.
+With the VTL Engine it is possible to easily work with data stored in many different ways. The so-called _environments_ provide a simple way to connect the engine with the most popular data source types (e.g. CSV files, local R data.frames, SDMX REST providers...). It is also possible to develop custom environments to connect the engine to your specific data storage.
 
 _VTL E&E is an Open Source project led by Bank of Italy and built with [Apache Maven](http://maven.apache.org/)._  _The project is licensed under the [European Public License 1.2.](https://osiride-public/~896sia/VTL/$%7BlicenseUrl%7D)_
