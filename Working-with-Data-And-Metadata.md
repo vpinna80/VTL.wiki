@@ -61,7 +61,7 @@ ds_1=data.frame(Id_1=c(10L, 10L, 11L, 11L),
 
 To enable the JSON repository containing all the structural information about the CSV datasets, select it in the _Metadata Repository_ choice list and set the URL to the json file (note the forward slashes and the _file:///_ start). 
 
-![immagine](https://github.com/user-attachments/assets/b3cb64b4-509d-49cc-87ac-a976faf3d6e8)
+![immagine](https://github.com/user-attachments/assets/46421559-e10a-45be-bfc0-36884a33829a)
 
 The information about the structure of the dataset will be retrieved from this repository. This is an example of a json file:
 
@@ -132,15 +132,15 @@ The CSV environment offers users the possibility to deal, for their transformati
 ### CSV Env Example
 The CSV environment is not available by default: you have to explicitly enable it in the _Engine Settings_ panel, by moving its label from the _Available_ to the _Active_ box. 
 
-![immagine](https://github.com/user-attachments/assets/f9b0f9a2-1ff9-4b0e-822c-10da3d555382)
+![immagine](https://github.com/user-attachments/assets/d70ae610-3f94-408d-af61-0a968049b21b)
 
 Once enabled, the environment directory must be configured in the _Environment Properties_ box. Select the environment from the choice list and write the directory where your CSV files are stored (note the back slashes).
 
-![immagine](https://github.com/user-attachments/assets/4029e583-980a-431a-a235-431adb317286)
+![immagine](https://github.com/user-attachments/assets/53a0b569-f83a-4660-9467-e0d96b75cf09)
 
 To enable the JSON repository containing all the structural information about the CSV datasets, select it in the _Metadata Repository_ choice list and set the URL to the json file (note the forward slashes and the _file:///_ start).
 
-![immagine](https://github.com/user-attachments/assets/b3cb64b4-509d-49cc-87ac-a976faf3d6e8)
+![immagine](https://github.com/user-attachments/assets/46421559-e10a-45be-bfc0-36884a33829a)
 
 Now you can write a transformation that uses the names of the CSV files as datasets. As an example, you can use the following CSVs and json file (just copy them into the directories you configure in your engine):
 
@@ -222,15 +222,15 @@ The SDMX Environment and Repository make it possible to use data and metadata co
 ### SDMX Env example
 The SDMX environment is not available by default: you have to explicitly enable it in the Engine Settings panel, by moving its label from the Available to the Active box.
 
-![immagine](https://github.com/user-attachments/assets/04f1f119-ecff-45e5-82b8-8c076c273507)
+![immagine](https://github.com/user-attachments/assets/76be346a-66bd-40be-80be-09cf7e1213dc)
 
 Once enabled, the SDMX **data** provider URL must be configured in the Environment Properties box. Select the environment from the choice list and write the URL
 
-![immagine](https://github.com/user-attachments/assets/805dedb9-e8b1-45dc-91c6-27d05905314e)
+![immagine](https://github.com/user-attachments/assets/dbefa0b5-7387-4543-ba9e-61136f5f9eba)
 
 To enable the SDMX repository containing all the structural information, select it in the Metadata Repository choice list and set the URL to SDMX **metadata** provider. 
 
-![immagine](https://github.com/user-attachments/assets/13e350c0-dea9-4c5e-9446-d85611839d52)
+![immagine](https://github.com/user-attachments/assets/016b9bf4-92c6-472b-8757-cf6be7dc6d9a)
 
 > In this example we use the BIS public SDMX provider (https://stats.bis.org/api/v1). Always remember to **configure the proxy** in the _Network Settings_ panel, if needed.
 
