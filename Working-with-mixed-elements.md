@@ -23,7 +23,7 @@ The combined SDMX and JSON repositories must be configured
 
 ![immagine](https://github.com/user-attachments/assets/9a6d657a-4afd-46d0-8fba-bef6f6bb87c6)
 
-This is the content of the metadata json file (note the **CL_FREQ** type for the **id_2** identifier)
+This is the content of the metadata json file (note the **CL_FREQ** type for the **Id_2** identifier)
 
 **ex_sdmx_cl.json**
 ```
@@ -82,7 +82,7 @@ In the VTL Studio Editor, you can type this simple transformation
 
 `ds := ds_1;`
 
-and check the results. You will notice that in the structure explorer, the **id_2** column is correctly defined as an identifier and its domain is **BIS:CL_FREQ(1.0):string**
+and check the results. You will notice that in the structure explorer, the **Id_2** column is correctly defined as an identifier and its domain is **BIS:CL_FREQ(1.0):string**
 
 ![immagine](https://github.com/user-attachments/assets/6e853a52-0636-49c3-9f05-8729c5386dc1)
 
