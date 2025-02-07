@@ -9,7 +9,7 @@ The data environments that are available out-of-the-box are:
 
 The metadata repositories that are available out-of-the-box are:
 
-* **The JSON Repository:** it's a json file that contains all structural information about datasets. It must be compiled according to the [guidelines](https://github.com/sdmx-twg/vtl/blob/master/Guidelines.md) that have been agreed by the VTL community
+* **The JSON Repository:** it's a JSON file that contains all structural information about datasets. It must be compiled according to the [guidelines](https://github.com/sdmx-twg/vtl/blob/master/Guidelines.md) that have been agreed by the VTL community
 * **The SDMX Repository:** it is a URL pointing to an SDMX REST web service.
 * **The SDMX & JSON combined Repository:** it's a combination of the two repository types, useful to exploit the rich metadata contained in an SDMX provider plus the flexibility of the json repo.
 
@@ -20,13 +20,13 @@ Furthermore, the **In-Memory Environment** and **In-Memory Repository** exist an
 # The R Environment
 If you are working with the VTL E&E inside an R session (i.e. using the RVTL package), the engine will be able to use the data.frames that are stored in the R Global Environment **by default**. This environment can be used in two different ways:
 
-1. **Standalone:** the data.frames are seamleassly available in the transformations, provided that they contain an attribute named **identifiers** that lists the dataset identifier components and an attribute names **measures** that lists the measure components. In the standalone mode the dataframe variables (the VTL components) can be of type: **Integer**, **String**, **Numeric**, **Boolean** and **Date**. Domains (codelists) are not supported.
+1. **Standalone:** the data.frames are seamlessly available in the transformations, provided that they contain an attribute named **identifiers** that lists the dataset identifier components and an attribute named **measures** that lists the measure components. In the standalone mode the dataframe variables (the VTL components) can be of type: **Integer**, **String**, **Numeric**, **Boolean** and **Date**. Domains (codelists) are not supported.
 
-2. **Coupled with the JSON metadata repository:** in this case the data.frames have to listed in the metadata _JSON repository_ (see section on metadata repositories for details). There are no limitations on the data types.
+2. **Coupled with the JSON metadata repository:** in this case the data.frames have to be listed in the metadata _JSON repository_ (see section on metadata repositories for details). There are no limitations on the data types.
 
 ### Standalone R env Example 
 
-Open RStudio and load the RVTL package. The create a data.frame as in the following code:
+Open RStudio and load the RVTL package. Then create a data.frame as in the following code:
 
 ```
 library(RVTL)
@@ -142,7 +142,7 @@ To enable the JSON repository containing all the structural information about th
 
 ![immagine](https://github.com/user-attachments/assets/b3cb64b4-509d-49cc-87ac-a976faf3d6e8)
 
-Now you can write a transformation that uses the names of the CSV files as datasets. As an example, you can use the following CSVs and json file (just copy them into the direcories you configure in your engine):
+Now you can write a transformation that uses the names of the CSV files as datasets. As an example, you can use the following CSVs and json file (just copy them into the directories you configure in your engine):
 
 **ds_1.csv**
 ```
