@@ -1,6 +1,6 @@
 # Mixing elements from JSON, SDMX, CSV and R
 
-The JSON and SDMX repositories can be used together to leverage the power of SDMX metadata associating it with local data. In the following examples we'll show hot to configure the engine to work CSV and R data. 
+The JSON and SDMX repositories can be used together to leverage the power of SDMX metadata associating it with local data. In the following examples we'll show how to configure the engine to work with CSV and R data. 
 
 ### R data with SDMX codelists
 In this example we will use the **CL_FREQ** codelist that is available in the **BIS public SDMX web service** (https://stats.bis.org/api/v1) as a domain for one of the variables of a data.frame that resides in the **R Global Environment**.
@@ -21,9 +21,9 @@ The R environment must be enabled
 
 The combined SDMX and JSON repositories must be configured
 
-![immagine](https://github.com/user-attachments/assets/f749aa9e-fe60-4c3e-8cb7-6d788f137895)
+![immagine](https://github.com/user-attachments/assets/9a6d657a-4afd-46d0-8fba-bef6f6bb87c6)
 
-This is the content of the metadata json file (note the **CL_FREQ** type for **id_2** identifier)
+This is the content of the metadata json file (note the **CL_FREQ** type for the **id_2** identifier)
 
 **ex_sdmx_cl.json**
 ```
@@ -97,7 +97,7 @@ The CSV environment must be enabled
 
 The combined SDMX and JSON repositories must be configured
 
-![immagine](https://github.com/user-attachments/assets/33973942-4e05-49f9-9a0e-1f0a7f346c3f)
+![immagine](https://github.com/user-attachments/assets/8e29eaf7-c863-45a2-8d99-976a91dadb33)
 
 This time the JSON metadata contents are quite simple
 
@@ -132,7 +132,7 @@ In the VTL Studio Editor, you can type this simple transformation
 
 `ds := ds_2;`
 
-and check the results. You will notice that in the structure explorer, all components are correctly associated to roles and domains from the DSD
+and check the results. You will notice that in the structure explorer, all components are correctly associated with roles and domains from the DSD
 
 ![immagine](https://github.com/user-attachments/assets/361afd3c-5b42-473a-8342-7242f6f47c48)
 
