@@ -2,22 +2,12 @@
 
 The JSON and SDMX repositories can be used together to leverage the power of SDMX metadata associating it with local data. In the following examples we'll show how to configure the engine to work with CSV and R data. 
 
-### R data with SDMX codelists
-In this example we will use the **CL_FREQ** codelist that is available in the **BIS public SDMX web service** (https://stats.bis.org/api/v1) as a domain for one of the variables of a data.frame that resides in the **R Global Environment**.
+### CSV data with SDMX codelists
+In this example we will use the **CL_FREQ** codelist that is available in the **BIS public SDMX web service** (https://stats.bis.org/api/v1) as a domain for one of the variables of a dataset that is stored as a CSV file in the CSV Environment.
 
-In R, create a data.frame as in the following snippet
+The CSV environment must be enabled
 
-```
-library(RVTL)
-ds_1=data.frame(Id_1=c(10L, 10L, 11L, 11L),                                     
-               Id_2 = c('A', 'M', 'A', 'M'),
-               Me_1 = c(5L, 2L, 3L, 4L),        
-               Me_2 = c(5.0, 10.5, 12.2, 20.3)) 
-```
-
-The R environment must be enabled
-
-![immagine](https://github.com/user-attachments/assets/07216f66-d983-4dec-8583-7d7f8721bc50)
+![immagine](https://github.com/user-attachments/assets/b72b826c-9f1b-4496-9ecf-8b47e718d8b5)
 
 The combined SDMX and JSON repositories must be configured
 
@@ -78,6 +68,15 @@ This is the content of the metadata json file (note the **CL_FREQ** type for the
 }
 ```
 
+This is the content of the **ds_1.csv** file
+```
+Id_1,Id_2,Me_1,Me_2
+10,A,5,5.0
+10,M,2,10.5
+11,A,3,12.2
+11,M,4,20.3
+```
+
 In the VTL Studio Editor, you can type this simple transformation
 
 `ds := ds_1;`
@@ -86,14 +85,14 @@ and check the results. You will notice that in the structure explorer, the **Id_
 
 ![immagine](https://github.com/user-attachments/assets/6e853a52-0636-49c3-9f05-8729c5386dc1)
 
-> A similar test can be done using data from the CSV environment
+> A similar test can be done using data from the R environment
 
-### CSV data with SDMX DSD
-In this example we will use the **BIS_EER** data structure definition (DSD) that is available in the **BIS public SDMX web service** (https://stats.bis.org/api/v1) as a structure for data defined in the CSV environment.
+### R data with SDMX DSD
+In this example we will use the **BIS_EER** data structure definition (DSD) that is available in the **BIS public SDMX web service** (https://stats.bis.org/api/v1) as a structure for an R data.frame that is defined in the R environment.
 
-The CSV environment must be enabled
+The Renvironment must be enabled
 
-![immagine](https://github.com/user-attachments/assets/b72b826c-9f1b-4496-9ecf-8b47e718d8b5)
+![immagine](https://github.com/user-attachments/assets/07216f66-d983-4dec-8583-7d7f8721bc50)
 
 The combined SDMX and JSON repositories must be configured
 
