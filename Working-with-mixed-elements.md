@@ -113,18 +113,13 @@ This time the JSON metadata contents are quite simple
 }
 ```
 
-This is the CSV that can be made available in the environment
+The R data.frame can be easily created using the SDMX Connectors
 
-**ds_2.csv**
+**ds_2**
 
 ```
-TIME_PERIOD,OBS_VALUE,OBS_STATUS,OBS_CONF,FREQ,EER_TYPE,EER_BASKET,REF_AREA,COLLECTION,TITLE_TS,OBS_PRE_BREAK,TIME_FORMAT,UNIT_MEASURE
-1996-04-11,82.62,A,F,D,N,B,IT,A,Italy - Nominal - Broad (64 economies),_N,,000
-1996-04-12,82.63,A,F,D,N,B,IT,A,Italy - Nominal - Broad (64 economies),_N,,000
-1996-04-13,1.0,H,F,D,N,B,IT,A,Italy - Nominal - Broad (64 economies),_N,,000
-1996-04-14,1.0,H,F,D,N,B,IT,A,Italy - Nominal - Broad (64 economies),_N,,000
-1996-04-15,82.76,A,F,D,N,B,IT,A,Italy - Nominal - Broad (64 economies),_N,,000
-
+# BIS effective change rates, daily, nominal, broad, italy
+ds_2 = RJSDMX::getTimeSeriesTable('BIS_PUBLIC', 'WS_EER/D.N.B.IT')
 ```
 
 In the VTL Studio Editor, you can type this simple transformation
