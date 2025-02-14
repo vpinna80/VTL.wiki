@@ -1,4 +1,5 @@
-Data Environments and Metadata Repositories are containers of data and metadata that the VTL E&E knows how to work with. Data environments often need to be coupled to a metadata repository to work (VTL is a metadata drive language), but in some cases they can work in a standalone way.
+Data Environments and Metadata Repositories are containers of data and metadata that the VTL E&E knows how to work with. Data environments often need to be coupled to a metadata repository to work (since VTL is a metadata drive language), but in some cases they can work in a standalone way. 
+Environments and repositories can be used together in various ways, so you could have datasets in R and in CSV and use them together, possibly leveraging metadata coming from and SDMX REST provider. 
 
 The data environments that are available out-of-the-box are:
 
@@ -13,7 +14,7 @@ The metadata repositories that are available out-of-the-box are:
 * **The SDMX Repository:** it is a URL pointing to an SDMX REST web service.
 * **The SDMX & JSON combined Repository:** it's a combination of the two repository types, useful to exploit the rich metadata contained in an SDMX provider plus the flexibility of the json repo.
 
-Furthermore, the **In-Memory Environment** and **In-Memory Repository** exist and they are used by the engine to store the transformation steps results (final and intermediate).
+Furthermore, the **In-Memory Environment** and **In-Memory Repository** are used by the engine to store the transformation steps results (final and intermediate).
 
 ***
 
