@@ -9,7 +9,7 @@ The data environments that are available out-of-the-box are:
 
 The metadata repositories that are available out-of-the-box are:
 
-* **The JSON Repository:** it's a JSON file that contains all structural information about datasets. It must be compiled according to the [guidelines](https://github.com/sdmx-twg/vtl/blob/master/Guidelines.md) that have been agreed by the VTL community
+* **The JSON Repository:** it's a JSON file that contains all structural information about datasets. It must be compiled according to the [Technical Notes](https://github.com/sdmx-twg/vtl/blob/master/v2.1/docs/Technical_Notes.md) that have been agreed by the VTL community
 * **The SDMX Repository:** it is a URL pointing to an SDMX REST web service.
 * **The SDMX & JSON combined Repository:** it's a combination of the two repository types, useful to exploit the rich metadata contained in an SDMX provider plus the flexibility of the json repo.
 
