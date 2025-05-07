@@ -238,6 +238,6 @@ To enable the SDMX repository containing all the structural information, select 
 A simple example transformation using the italian effective exchange rates from the BIS could be:
 
 ```
-ds:='BIS:WS_EER(1.0)/D.N.B.IT';
+ds:='BIS:WS_EER(1.0):D.N.B.IT';
 ```
 Just compile the transformation and check the output in the Dataset, Structure and Graph explorers. 
